@@ -1,75 +1,36 @@
-# React + TypeScript + Vite
+## Mini Project 2
+A React + Typescript e-commerce frontend built for Mini Project 2 (AIM-FSDFAI).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Cotton Country E-commerce Store
+Cotton Country is a brand dedicated to making clothes using 100% cotton and this is their e-commerce website.
+(My Capstone project is not an e-commerce store)
 
-Currently, two official plugins are available:
+## Tech Stack
+- React + Typescript
+- Zustand (cart state)
+- shadcn/ui
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Pages
+- Product Listing - This route shows the list of products Cotton Country sells in their website.
+- Product Detail - This route shows the details of the product you had clicked.
+- Cart - This route shows what has been added to the cart, which could be empty if nothing has been added, as well as the total price.
 
-## React Compiler
+## Setup
+Run these two commands in your project root:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+npm install
 
-## Expanding the ESLint configuration
+npm run dev
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+# Screenshots
+Product Listing
+<img width="1786" height="866" alt="Screenshot 2026-12-15 at 9 14 19 AM" src="https://github.com/user-attachments/assets/aeae3f57-f380-4702-b5a6-0df86dc02480" />
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Product Detail
+<img width="1781" height="899" alt="Screenshot 2026-12-15 at 9 14 30 AM" src="https://github.com/user-attachments/assets/80a82d70-abf3-4662-8c8e-9b0a36231d28" />
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Cart
+<img width="1788" height="796" alt="Screenshot 2026-12-15 at 9 14 40 AM" src="https://github.com/user-attachments/assets/ba821883-1308-4896-8fa4-9fffeb391af8" />
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 
-```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
