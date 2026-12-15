@@ -23,14 +23,17 @@ npm install
 npm run dev
 
 # Screenshots
+
 Product Listing
-<img width="1786" height="866" alt="Screenshot 2026-12-15 at 9 14 19 AM" src="https://github.com/user-attachments/assets/aeae3f57-f380-4702-b5a6-0df86dc02480" />
+<img width="1786" height="866" alt="Screenshot 2026-12-15 at 9 14 19 AM" src="https://github.com/user-attachments/assets/56ee8826-8903-46ba-acd1-beec6bb5469e" />
+
 
 Product Detail
-<img width="1781" height="899" alt="Screenshot 2026-12-15 at 9 14 30 AM" src="https://github.com/user-attachments/assets/80a82d70-abf3-4662-8c8e-9b0a36231d28" />
+<img width="1781" height="899" alt="Screenshot 2026-12-15 at 9 14 30 AM" src="https://github.com/user-attachments/assets/1896eccb-f904-47f2-87bd-6485d8c97bab" />
+
 
 Cart
-<img width="1788" height="796" alt="Screenshot 2026-12-15 at 9 14 40 AM" src="https://github.com/user-attachments/assets/ba821883-1308-4896-8fa4-9fffeb391af8" />
+<img width="1788" height="796" alt="Screenshot 2026-12-15 at 9 14 40 AM" src="https://github.com/user-attachments/assets/8be706e1-7b0f-4137-9faa-66cd2dc24b73" />
 
 
 
