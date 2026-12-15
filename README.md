@@ -35,5 +35,7 @@ Product Detail
 Cart
 <img width="1788" height="796" alt="Screenshot 2026-12-15 at 9 14 40 AM" src="https://github.com/user-attachments/assets/8be706e1-7b0f-4137-9faa-66cd2dc24b73" />
 
+## Vercel Deployment URL
+https://miniproject2trial.vercel.app/
 
 
