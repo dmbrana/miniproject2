@@ -31,7 +31,7 @@ export function CartPage() {
         {/* Left: Cart Items List */}
         <div className="lg:col-span-2 space-y-4">
           {items.map((item) => (
-            <Card key={item.product.id} className="flex items-left justify-between p-4">
+            <Card key={item.product.id} className="flex items-start justify-between p-4">
               <div className="flex items-left gap-4">
                 <img
                   src={item.product.image}
